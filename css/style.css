@@ -1,5 +1,4 @@
-   
-      /*  body {
+/*  body {
             font-family: Arial, sans-serif;
             background-color: #f4f4f9; /* Cor de fundo suave *
             margin: 20px;
@@ -57,38 +56,67 @@
             font-size: 12px;
         }*/
 
+.caixa_pacote {
+  width: 50px;
+  vertical-align: middle;
+  margin-right: 10px;
+}
 
-        .caixa_pacote{
-
-            width: 50px;
-            vertical-align: middle;
-            margin-right: 10px;
-        }
-
-        /* Estilo base */
-.bg-tupper { background-color: #d63384; color: white; }
+/* Estilo base */
+.bg-tupper {
+  background-color: #545253;
+  color: white;
+}
 
 .caixa_pacote {
-    max-width: 100px; /* Controla o tamanho da imagem */
-    height: auto;
+  max-width: 100px; /* Controla o tamanho da imagem */
+  height: auto;
 }
 
 /* --- MÁGICA DA IMPRESSÃO (PDF) --- */
 @media print {
-    /* Esconde botões e campos de entrada */
-    .form-control, .btn, label, hr, .alert { display: none !important; }
-    
-    /* Mostra o título do relatório */
-    #tituloRelatorio { display: block !important; color: black; }
-    
-    /* Remove sombras e cores de fundo para economizar tinta */
-    .card, body, .container { 
-        box-shadow: none !important; 
-        border: none !important; 
-        background-color: white !important; 
-        margin-top: 0 !important;
-    }
-    
-    /* Garante que a tabela ocupe a folha toda */
-    table { width: 100% !important; border: 1px solid #000; }
+  /* Esconde botões e campos de entrada */
+  .form-control,
+  .btn,
+  label,
+  hr,
+  .alert {
+    display: none !important;
+  }
+
+  /* Mostra o título do relatório */
+  #tituloRelatorio {
+    display: block !important;
+    color: black;
+  }
+
+  /* Remove sombras e cores de fundo para economizar tinta */
+  .card,
+  body,
+  .container {
+    box-shadow: none !important;
+    border: none !important;
+    background-color: white !important;
+    margin-top: 0 !important;
+  }
+
+  /* Garante que a tabela ocupe a folha toda */
+  table {
+    width: 100% !important;
+    border: 1px solid #000;
+  }
+}
+
+.custom-pdf-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Estilo para a imagem do ícone Flaticon */
+.icon-flaticon {
+  height: 1.2em;
+
+  width: auto;
+  margin-right: 8px;
 }
